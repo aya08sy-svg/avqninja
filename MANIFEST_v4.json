@@ -1,0 +1,56 @@
+{
+ "format": "AVQ-STACK v4",
+ "built": "2026-12-06T07:04:11Z",
+ "token": "1d71619f08c4",
+ "cap_bytes": 14500000,
+ "stacks": {
+  "V4_AGENTS": {
+   "files": 39,
+   "parts": [
+    "AVQ4_STACK_V4_AGENTS_part01.txt"
+   ],
+   "bytes": 739601
+  },
+  "V4_DOCTRINE": {
+   "files": 19,
+   "parts": [
+    "AVQ4_STACK_V4_DOCTRINE_part01.txt"
+   ],
+   "bytes": 2630141
+  },
+  "V4_HARNESS": {
+   "files": 85,
+   "parts": [
+    "AVQ4_STACK_V4_HARNESS_part01.txt"
+   ],
+   "bytes": 1209429
+  },
+  "V4_KB_CATALOGUES": {
+   "files": 424,
+   "parts": [
+    "AVQ4_STACK_V4_KB_CATALOGUES_part01.txt",
+    "AVQ4_STACK_V4_KB_CATALOGUES_part02.txt",
+    "AVQ4_STACK_V4_KB_CATALOGUES_part03.txt"
+   ],
+   "bytes": 34062683
+  },
+  "V4_KB_HARVEST": {
+   "files": 377,
+   "parts": [
+    "AVQ4_STACK_V4_KB_HARVEST_part01.txt"
+   ],
+   "bytes": 4051843
+  },
+  "V4_PROMPTS": {
+   "files": 411,
+   "parts": [
+    "AVQ4_STACK_V4_PROMPTS_part01.txt"
+   ],
+   "bytes": 11260437
+  }
+ },
+ "files": 1355,
+ "content_bytes": 53954134,
+ "evidence_ids": 24789,
+ "oversize_parts": []
+}

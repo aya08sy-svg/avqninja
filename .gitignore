@@ -1,0 +1,4 @@
+# Written by stack_pack_v4.py. Do not remove.
+# local_only/ records every original value next to its replacement:
+# publishing it undoes the scrub.
+local_only/
